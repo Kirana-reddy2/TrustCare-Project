@@ -1,0 +1,32 @@
+.tag1{
+    font-size: 2rem;
+   padding-top: 3rem;
+    font-weight: 600;
+    text-align: center;
+    
+    color: #2cd3e2;
+}
+.card text-bg-dar,img{
+    height: 30rem;
+    width: 26rem;
+    border-radius: 0%;
+    
+   
+    
+}
+.container{
+   text-align:center;
+ 
+  background-color: white;
+ width: fit-content;
+ height:20rem;
+ align-content: center;
+ margin-right: 5rem;
+}
+.contact1 {
+    width: 80%;
+    margin-left: 8rem;
+    padding-top: 3rem;
+  border: none;
+  
+}

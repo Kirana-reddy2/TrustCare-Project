@@ -1,0 +1,60 @@
+
+.nav1 {
+    background-color: rgba(80, 208, 208, 0.701);
+    display: flex;
+    
+    padding: 1rem;
+}
+
+.title {
+    font-family: Campton, sans-serif, 'Helvetica Neue', Helvetica, Arial;
+    color: rgba(0, 0, 0, 0.623);
+    font-weight: bold;
+    margin: 0; 
+}
+
+.titles {
+    display: flex;
+    flex-direction: column; 
+    margin-left: 1rem; 
+    text-align: left; 
+    cursor: pointer;
+}
+
+.title1 {
+   font-family: cursive;
+   font-style: oblique;
+   font-weight: lighter;
+   padding-top: 0.3rem;
+   font-size: 0.7rem;
+   
+}
+.full-width-video {
+    width: 61%;
+    height:500px;
+   float: right;
+   margin-left: 4rem;
+   
+    
+}
+.videocaption {
+    
+    align-items: center;
+    background-image: linear-gradient(to left, #abdbde2a, #1bb1da47); 
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+}
+.f{
+    background-color: white;
+}
+.button1{
+    border-radius: 0.2rem;
+    background-color: rgba(48, 206, 206, 0.701);
+    color: white;
+    padding: 0.4rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border: 1px solid rgba(88, 227, 227, 0.733);  
+}
+
