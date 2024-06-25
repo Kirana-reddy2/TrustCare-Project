@@ -18,7 +18,7 @@
    text-align:center;
  
   background-color: white;
- width: fit-content;
+ width:30rem;
  height:20rem;
  align-content: center;
  margin-right: 5rem;
@@ -30,3 +30,5 @@
   border: none;
   
 }
+
+

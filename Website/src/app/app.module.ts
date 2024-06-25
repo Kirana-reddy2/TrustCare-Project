@@ -12,6 +12,15 @@ import { DepartmentsComponent } from './departments/departments.component';
 import { LoginComponent } from './login/login.component';
 import { FormsModule } from '@angular/forms';
 import { RegisterComponent } from './register/register.component';
+import { RouterModule } from '@angular/router';
+import { LoginpageComponent } from './loginpage/loginpage.component';
+import { HttpClientModule } from '@angular/common/http';
+import { BookingComponent } from './booking/booking.component';
+import { MatInputModule } from '@angular/material/input';
+import { BlogComponent } from './blog/blog.component';
+import { ForgotpasswordComponent } from './forgotpassword/forgotpassword.component';
+import { DoctorsComponent } from './doctors/doctors.component';
+import { SymptomsComponent } from './symptoms/symptoms.component';
 
 
 
@@ -27,15 +36,24 @@ import { RegisterComponent } from './register/register.component';
     DepartmentsComponent,
     LoginComponent,
     RegisterComponent,
-   
+    LoginpageComponent,
+    BookingComponent,
+    BlogComponent,
+    ForgotpasswordComponent,
+    DoctorsComponent,
+    SymptomsComponent,
+    
+    
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
-    FormsModule
-    
+    FormsModule,
+    RouterModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]
+  
 })
 export class AppModule { }

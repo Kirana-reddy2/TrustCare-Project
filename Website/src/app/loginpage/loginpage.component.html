@@ -1,0 +1,29 @@
+<div class="component-container">
+    <form #registerForm="ngForm" (ngSubmit)="registerpatient(registerForm)">
+        <span>
+            <b>Name:</b><input type="text" id="name" name="name" [(ngModel)]="patientData.name" required minlength="5" maxlength="30"><br></span>
+        <span><br/>
+            <b>Gender:</b><select id="gender" name="gender" [(ngModel)]="patientData.Gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select><br/></span><br/>
+        <span>
+            <b>DOB:</b><input type="date" id="dob" name="dob" [(ngModel)]="patientData.dateofbirth" required><br></span><br/>
+        <span>
+            <b>Mobile:</b><input type="text" id="mobile" name="mobile" [(ngModel)]="patientData.mobilenumber" #mobilenumber="ngModel" required minlength="10" maxlength="10"><br></span><br/>
+        <span>
+            <b>Email:</b><input type="email" id="userName" name="userName" [(ngModel)]="patientData.email" required minlength="6" maxlength="30"><br></span><br/>
+        <span>
+            <b>Password:</b><input type="password" id="password" name="password" [(ngModel)]="patientData.password" required minlength="8" maxlength="20"><br></span><br/>
+        <button type="submit">Sign Up</button>
+    </form>
+    <div>
+        <div *ngIf="mobilenumber.errors?.['required'] && mobilenumber.touched"><p>Please enter a valid Mobile number</p></div>
+        <div *ngIf="mobilenumber.errors?.['minlength'] && mobilenumber.touched"><p>Please enter 10 characters for mobile</p></div>
+        <div *ngIf="mobilenumber.errors?.['maxlength'] && mobilenumber.touched"><p>Please enter 10 characters for mobile</p></div>
+        <!-- Add similar error checks for the user name field -->
+        <div *ngIf="registerForm.controls['email'].errors?.['required'] && registerForm.controls['email'].touched"><p>Please enter a valid User Name</p></div>
+        <div *ngIf="registerForm.controls['email'].errors?.['minlength'] && registerForm.controls['email'].touched"><p>User Name must be at least 6 characters long</p></div>
+        <div *ngIf="registerForm.controls['email'].errors?.['maxlength'] && registerForm.controls['email'].touched"><p>User Name cannot exceed 30 characters</p></div>
+    </div>
+  </div>

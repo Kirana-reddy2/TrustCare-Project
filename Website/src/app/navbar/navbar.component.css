@@ -2,8 +2,36 @@
 .nav1 {
     background-color: rgba(80, 208, 208, 0.701);
     display: flex;
-    
+    align-items: center;
     padding: 1rem;
+   
+}
+.options  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    background-color: rgba(240, 255, 255, 0.87);
+}
+.options1 {
+    color: black;
+    text-decoration: none;
+   
+    
+}
+
+  
+  
+  
+
+.options1:hover {
+  color: white;
+  background-color:rgba(80, 208, 208, 0.701);
+   
+    padding: 0.1rem;
+    
 }
 
 .title {
@@ -19,6 +47,7 @@
     margin-left: 1rem; 
     text-align: left; 
     cursor: pointer;
+    
 }
 
 .title1 {
@@ -45,9 +74,7 @@
     border-radius: 10px;
     display: flex;
 }
-.f{
-    background-color: white;
-}
+
 .button1{
     border-radius: 0.2rem;
     background-color: rgba(48, 206, 206, 0.701);
@@ -56,5 +83,26 @@
     font-size: 1.2rem;
     font-weight: 500;
     border: 1px solid rgba(88, 227, 227, 0.733);  
+}
+.nav2{
+    height: 3.3rem;
+   
+   
+}
+.options2 a {
+    color:  rgba(0, 0, 0, 0.623);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem;
+    margin-left: 1rem; /* Space between links */
+    
+}
+
+.options2 a:hover,.options2 i:hover {
+    background-color: white;
+    color: rgba(48, 206, 206, 0.701);
+}
+.options2{
+    margin-left: 40rem;
 }
 
