@@ -1,10 +1,13 @@
-import { Component,ViewChild} from '@angular/core';
-import { MatDatepicker } from '@angular/material/datepicker';
-import { MatInput } from '@angular/material/input';
+import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+
 @Component({
   selector: 'app-booking',
   templateUrl: './booking.component.html',
-  styleUrl: './booking.component.css'
+  styleUrls: ['./booking.component.css']
 })
 export class BookingComponent {
+
+ 
+
 }

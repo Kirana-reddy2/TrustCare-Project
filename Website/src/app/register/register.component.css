@@ -66,8 +66,7 @@
     padding: 0.5rem;
     border: 1px solid #ccc;
     border-radius: 1px;
-    font-size: 1rem;
-   
+    font-size: 1rem; 
 }
 .form-group input:hover{
     background-color: azure;

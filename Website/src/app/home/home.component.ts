@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-
+import { NgForm } from '@angular/forms';
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
@@ -63,5 +63,15 @@ export class HomeComponent implements OnInit {
   toggleAnswer(faq: any) {
     faq.showAnswer = !faq.showAnswer;
   }
-
+  subscribeSubmit(form: NgForm) {
+    if (form.valid) {
+      alert('Thanks For Subscribing!');
+      form.resetForm();
+    } else {
+      alert('Failed to Subscribe. Please check the form.');
+      Object.values(form.controls).forEach(control => {
+        control.markAsTouched();
+      });
+    }
+  }
 }

@@ -21,6 +21,11 @@ import { BlogComponent } from './blog/blog.component';
 import { ForgotpasswordComponent } from './forgotpassword/forgotpassword.component';
 import { DoctorsComponent } from './doctors/doctors.component';
 import { SymptomsComponent } from './symptoms/symptoms.component';
+import { CancerComponent } from './cancer/cancer.component';
+import { TuberculosisComponent } from './tuberculosis/tuberculosis.component';
+import { CovieshieldComponent } from './covieshield/covieshield.component';
+import { HeartblogComponent } from './heartblog/heartblog.component';
+import { LogoutComponent } from './logout/logout.component';
 
 
 
@@ -42,6 +47,11 @@ import { SymptomsComponent } from './symptoms/symptoms.component';
     ForgotpasswordComponent,
     DoctorsComponent,
     SymptomsComponent,
+    CancerComponent,
+    TuberculosisComponent,
+    CovieshieldComponent,
+    HeartblogComponent,
+    LogoutComponent,
     
     
   ],
@@ -50,7 +60,8 @@ import { SymptomsComponent } from './symptoms/symptoms.component';
     AppRoutingModule,
     FormsModule,
     RouterModule,
-    HttpClientModule
+    HttpClientModule,
+   
   ],
   providers: [],
   bootstrap: [AppComponent]

@@ -51,4 +51,10 @@ export class RegisterService {
  getAllCustomers() {
    return this.http.get("http://localhost:8083/getallnames");
  }
+ login(Email: string, Password: string){
+  return this.http.get("http://localhost:8083/loginUser/${Email}/${Password}");
+ }
+ contact(data:any){
+return this.http.post("http://localhost:8083/contactform", data);
+ }
 }

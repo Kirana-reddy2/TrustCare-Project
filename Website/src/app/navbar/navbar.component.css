@@ -11,8 +11,8 @@
     align-items: center;
     justify-content: space-between;
     padding: 1rem;
-    margin-left: 2rem;
-    margin-right: 2rem;
+    margin-left: 0.8rem;
+    margin-right: 0.8rem;
     background-color: rgba(240, 255, 255, 0.87);
 }
 .options1 {
@@ -106,3 +106,28 @@
     margin-left: 40rem;
 }
 
+ 
+  .dropdown-menu {
+    display: block;
+    position: absolute;
+    background-color: white;
+  margin-top: 1rem;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  
+right: 10px;
+   
+  }
+  
+  /* Style for the dropdown links */
+  .dropdown-menu a {
+    color: black;
+  text-align: center;
+  
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-menu a:hover {
+    background-color: rgba(80, 208, 208, 0.701);
+  }
+  

@@ -9,6 +9,12 @@ import { HomeComponent } from './home/home.component';
 import { BookingComponent } from './booking/booking.component';
 import { BlogComponent } from './blog/blog.component';
 import { ForgotpasswordComponent } from './forgotpassword/forgotpassword.component';
+import { CancerComponent } from './cancer/cancer.component';
+import { HeartblogComponent } from './heartblog/heartblog.component';
+import { TuberculosisComponent } from './tuberculosis/tuberculosis.component';
+import { CovieshieldComponent } from './covieshield/covieshield.component';
+import { LogoutComponent } from './logout/logout.component';
+import { DoctorsComponent } from './doctors/doctors.component';
 
 const routes: Routes = [
  {path:'' ,component:HomeComponent},
@@ -19,7 +25,13 @@ const routes: Routes = [
   {path:'departments', component:DepartmentsComponent},
   {path:'booking',  component:BookingComponent},
   {path:'blog',component:BlogComponent},
-  {path:'forgot',component:ForgotpasswordComponent}
+  {path:'forgot',component:ForgotpasswordComponent},
+  {path:'read',component:CancerComponent},
+  {path:'heartblog',component:HeartblogComponent},
+  {path:'tuberblog',component:TuberculosisComponent},
+  {path:'vaccine',component:CovieshieldComponent},
+  {path:'logout',component:LogoutComponent},
+  { path: 'doctors', component: DoctorsComponent },
 ];
 
 @NgModule({
