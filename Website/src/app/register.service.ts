@@ -2,14 +2,14 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
 import { Router } from '@angular/router';
-import { Subject } from 'rxjs';
+import { Observable, Subject } from 'rxjs';
 @Injectable({
   providedIn: 'root'
 })
 export class RegisterService {
   isUserloggedIn :any; 
   loginStatus: Subject<any>;      
-
+  private baseUrl = 'http://localhost:8083'; // Adjust the base URL as needed
  constructor(private http: HttpClient, private router: Router) {
    this.isUserloggedIn=true;
    this.loginStatus = new Subject();
@@ -51,10 +51,14 @@ export class RegisterService {
  getAllCustomers() {
    return this.http.get("http://localhost:8083/getallnames");
  }
- login(Email: string, Password: string){
-  return this.http.get("http://localhost:8083/loginUser/${Email}/${Password}");
+ login(email: string, Password: string){
+  return this.http.get("http://localhost:8083/loginUser/${email}/${Password}");
  }
- contact(data:any){
-return this.http.post("http://localhost:8083/contactform", data);
- }
+ saveContactForm(formData: any) {
+  // Adjust the API endpoint URL according to your backend setup
+  return this.http.post<any>('http://localhost:8083/contactform', formData);
+}
+ 
+
+
 }

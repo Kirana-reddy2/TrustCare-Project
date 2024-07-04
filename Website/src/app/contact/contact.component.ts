@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
 import { NgForm } from '@angular/forms';
-import { RegisterService } from '../register.service'; // Import RegisterService
+import { HttpErrorResponse } from '@angular/common/http';
+import { RegisterService } from '../register.service';
+
 @Component({
   selector: 'app-contact',
   templateUrl: './contact.component.html',
@@ -9,9 +11,9 @@ import { RegisterService } from '../register.service'; // Import RegisterService
 export class ContactComponent {
   contact = {
     firstname: '',
-    Email: '',
+    email: '',
     country: '',
-    address:'',
+    address: '',
     message: ''
   };
 
@@ -21,24 +23,22 @@ export class ContactComponent {
 
   submitForm(form: NgForm): void {
     if (form.invalid) {
-      // Form is invalid, Angular validation messages will be shown automatically
       return;
     }
 
-    // Form is valid, send data to backend via RegisterService
-    this.registerService.contact(this.contact)
+    this.registerService.saveContactForm(this.contact)
       .subscribe(
         () => {
-          alert('Contact form submitted successfully!');
+          this.errorMessage = ''; // Clear any previous error message
+          alert('Form submitted successfully!');
           form.resetForm();
-          this.errorMessage = '';
         },
-        (error) => {
+        (error: HttpErrorResponse) => {
           console.error('Error submitting contact form:', error);
-          if (error.error && error.error.message === 'Email already exists') {
-            this.errorMessage = 'Email already exists. Please use a different email.';
-          } else {
-            this.errorMessage = 'Failed to submit contact form. Please try again later.';
+          if (error.status === 200) {
+            alert('Form submitted successfully!');
+          }else {
+            alert('Form Is Already Submitted, We will Connect You Shortly ');
           }
         }
       );

@@ -18,10 +18,10 @@
                         <div class="form-group">
                             <label class="name" for="email">Email Address</label>
                             <input type="email" class="form-control" id="email" name="email" required
-                                [(ngModel)]="contact.Email" #Email="ngModel">
-                            <small class="text-danger" *ngIf="Email.invalid && (Email.dirty || Email.touched)">
-                                <p *ngIf="Email.errors?.['required']">Please Enter Your EmailId</p>
-                                <p *ngIf="Email.errors?.['Email']">Invalid email format.</p>
+                                [(ngModel)]="contact.email" #email="ngModel">
+                            <small class="text-danger" *ngIf="email.invalid && (email.dirty || email.touched)">
+                                <p *ngIf="email.errors?.['required']">Please Enter Your EmailId</p>
+                                <p *ngIf="email.errors?.['email']">Invalid email format.</p>
                             </small>
                         </div>
                         <div class="form-group">

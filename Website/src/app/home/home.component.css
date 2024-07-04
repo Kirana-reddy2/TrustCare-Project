@@ -105,23 +105,25 @@
   
 }
 .subscribe{
-  background-image: linear-gradient(to right, whitesmoke, rgb(211, 243, 243), whitesmoke);
+  background-image: linear-gradient(to right, whitesmoke, rgba(112, 223, 223, 0.349), whitesmoke);
 }
 .subscribe h2{
   font-size: 30px;
     margin-bottom: 20px;
     font-family: Lato, sans-serif;
-    font-weight: 600;
+   text-shadow: 1px 1px white;
     text-align: center;
     padding: 4rem;
     padding-bottom: 1rem;
-    color: rgb(0, 0, 0);
+    color: black;
+    font-weight: 600;
 }
 .small-line {
   width: 13rem; /* Adjust the width as needed */
-  height: 4px; /* Adjust the height as needed */
-  background-image: linear-gradient(to right, rgba(248, 118, 140, 0.573), rgba(248, 118, 140, 0.573), whitesmoke);
+  height:4px; /* Adjust the height as needed */
+  background-image: linear-gradient(to right, rgba(248, 118, 140, 0.573), rgba(0, 0, 0, 0.388),rgba(248, 118, 140, 0.573) );
   margin: auto;
+  
 }
 .subscribe {
   display: flex;
@@ -139,7 +141,7 @@
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   background-color: white;
   margin-top: 2.2rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 3rem;
 }
 
 .input-container i {
@@ -160,7 +162,7 @@
 .input-container button {
   height:3rem;
   border: none;
-  background-color:rgba(48, 206, 206, 0.701) ;
+  background-color:rgba(48, 206, 206, 0.87) ;
   color: white;
   padding: 0 20px;
   cursor: pointer;

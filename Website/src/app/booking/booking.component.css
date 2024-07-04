@@ -84,3 +84,7 @@ form button {
     text-decoration: underline;
     text-decoration-color: white;
 }
+.form-container button:disabled{
+    background-color: grey;
+    }
+    

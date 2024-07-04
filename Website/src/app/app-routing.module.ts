@@ -15,6 +15,17 @@ import { TuberculosisComponent } from './tuberculosis/tuberculosis.component';
 import { CovieshieldComponent } from './covieshield/covieshield.component';
 import { LogoutComponent } from './logout/logout.component';
 import { DoctorsComponent } from './doctors/doctors.component';
+import { DentalComponent } from './dental/dental.component';
+import { NeurologistComponent } from './neurologist/neurologist.component';
+import { OncologistComponent } from './oncologist/oncologist.component';
+import { CardiologistComponent } from './cardiologist/cardiologist.component';
+import { OrthoComponent } from './ortho/ortho.component';
+import { PediatricianComponent } from './pediatrician/pediatrician.component';
+import { GynecologistComponent } from './gynecologist/gynecologist.component';
+import { GastroentrologistComponent } from './gastroentrologist/gastroentrologist.component';
+import { GeneralComponent } from './general/general.component';
+import { DermatologistComponent } from './dermatologist/dermatologist.component';
+import { NutritionistComponent } from './nutritionist/nutritionist.component';
 
 const routes: Routes = [
  {path:'' ,component:HomeComponent},
@@ -32,6 +43,17 @@ const routes: Routes = [
   {path:'vaccine',component:CovieshieldComponent},
   {path:'logout',component:LogoutComponent},
   { path: 'doctors', component: DoctorsComponent },
+  {path:'dental',component:DentalComponent},
+  {path:'neuro',component:NeurologistComponent},
+  {path:'oncologist',component:OncologistComponent},
+  {path:'cardiologist',component:CardiologistComponent},
+  {path:'ortho',component:OrthoComponent},
+  {path:'children',component:PediatricianComponent},
+  {path:'gynecologist',component:GynecologistComponent},
+  {path:'gastro',component:GastroentrologistComponent},
+  {path:'general',component:GeneralComponent},
+  {path:'dermal',component:DermatologistComponent},
+  {path:'nutrition',component:NutritionistComponent}
 ];
 
 @NgModule({

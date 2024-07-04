@@ -7,11 +7,11 @@ import { Observable } from 'rxjs';
 })
 export class DoctorsService {
 
-  private baseUrl = 'http://localhost:8083/getdoctorsbydept/dentistry';
+  private baseUrl = 'http://localhost:8083';
 
   constructor(private http: HttpClient) { }
 
-  getDoctorsByDepartment(dept: string): Observable<any> {
-    return this.http.get(`${this.baseUrl}/getdoctorsbydept/${dept}`);
+  getDoctorsByDepartment(deptid: any): Observable<any> {
+    return this.http.get(`${this.baseUrl}/getAllDoctorsBydeptid/${deptid}`);
   }
 }

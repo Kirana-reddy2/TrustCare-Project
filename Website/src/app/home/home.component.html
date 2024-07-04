@@ -5,14 +5,13 @@
         <span *ngFor="let char of displayedChars; let i = index" [ngStyle]="{'animation-delay': (i * 0.1) + 's'}">{{
           char }}</span>
       </h2>
-
       <p>At TrustCare, we believe in personalized healthcare. Our commitment extends beyond medicine and
         technology, prioritizing your holistic well-being.</p>
-      <button class="button1">FIND A DOCTOR</button>
+      <button class="button1" routerLink="/departments">FIND A DOCTOR</button>
     </div>
     <video class="full-width-video" autoplay loop muted>
       <source
-        src="https://media.istockphoto.com/id/1408396549/video/portrait-of-joyous-female-doctor-at-work.mp4?s=mp4-640x640-is&k=20&c=UCGo7Zk_RfAyxjkSG0VtjG47DbA_FXzwIvgezeUY0M8="
+       src="https://media.istockphoto.com/id/1408396549/video/portrait-of-joyous-female-doctor-at-work.mp4?s=mp4-640x640-is&k=20&c=UCGo7Zk_RfAyxjkSG0VtjG47DbA_FXzwIvgezeUY0M8="
         type="video/mp4">
       Your browser does not support the video tag.
     </video>
@@ -73,18 +72,17 @@
   <div class="small-line"></div>
   <div class="input-container">
     <i class="fas fa-envelope" style="color:grey;"></i>
-    <form #subscribeForm="ngForm" (ngSubmit)="subscribeSubmit(subscribeForm)" novalidate>
-      <input type="email" name="email" ngModel required email placeholder="Enter your email" style="width: 20rem;">
+    <form #contactForm="ngForm" (ngSubmit)="submitForm(contactForm)">
+    <input type="email" name="email" ngModel required email placeholder="Enter your email" style="width: 20rem;">
 
-      <button type="submit" [disabled]="!subscribeForm.valid">Submit</button>
-    </form>
+    <button type="submit" [disabled]="!contactForm.valid">Submit</button>
+</form>
   </div>
-  <div *ngIf="subscribeForm.controls['email'].touched && subscribeForm.controls['email'].errors?.['required']">
+  <div *ngIf="contactForm.controls['email'].touched && contactForm.controls['email'].errors?.['required']">
     <p style="color: red ;">Email is required</p>
   </div>
-  <div *ngIf="subscribeForm.controls['email'].touched && subscribeForm.controls['email'].errors?.['email']">
+  <div *ngIf="contactForm.controls['email'].touched && contactForm.controls['email'].errors?.['email']">
     <p style="color: red;margin-top: 0;">Please enter a valid email address</p>
-
   </div>
 
 

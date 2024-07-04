@@ -11,10 +11,10 @@ export class DepartmentsComponent {
 
   constructor(private router: Router, private doctorService: DoctorsService) { }
 
-  ngOnInit(): void { }
+ 
 
-  onSpecialityChange(department: string): void {
-    this.doctorService.getDoctorsByDepartment(department).subscribe((data: any[]) => {
+  onSpecialityChange(deptid: any): void {
+    this.doctorService.getDoctorsByDepartment(deptid).subscribe((data: any[]) => {
       this.doctors = data;
     });
   }
