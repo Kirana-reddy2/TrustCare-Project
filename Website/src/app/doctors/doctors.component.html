@@ -1,12 +1,14 @@
-<h2>Anniversary</h2>
-<div class="col-12" style="padding-left: 20px; padding-right: 20px;">
-  <div class="card-container">
-    <div class="card" *ngFor="let doctors of DoctorsList">
-      <img class="card-img-top" [src]="doctors.img" alt="Card image cap">
-      <h3>{{doctors.name}}</h3>
-      <p>Price:{{doctors.qualification}}</p>
-      
-      <button class="add-to-cart">Add to Cart</button>
+<div class="booked-checkups">
+  <div class="doctor">
+    <div class="doctor-info">
+      <h3>Dr. John Doe</h3>
+      <p>Specialty: Cardiology</p>
+      <p>Date: July 10, 2024</p>
+      <p>Time: 10:00 AM</p>
+    </div>
+    <div class="actions">
+      <button>Cancel Appointment</button>
     </div>
   </div>
+  
 </div>

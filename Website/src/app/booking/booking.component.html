@@ -7,7 +7,7 @@
         
         <div class="form-container">
             <div class="container2">
-                <form class="form" (ngSubmit)="generateOTP()" #bookingForm="ngForm">
+                <form class="form" (ngSubmit)="generateOTP(bookingForm)" #bookingForm="ngForm">
                     <label for="name">Name</label>
                     <input type="text" id="name" name="name" [(ngModel)]="appointmentData.name" required>
                     <div *ngIf="bookingForm.controls['name'].invalid && (bookingForm.controls['name'].dirty || bookingForm.controls['name'].touched)"
@@ -23,7 +23,7 @@
                         <input type="radio" id="female" name="gender" value="Female" [(ngModel)]="appointmentData.gender" required>
                     </div>
                     <div *ngIf="bookingForm.controls['gender'].invalid && (bookingForm.controls['gender'].dirty || bookingForm.controls['gender'].touched)"
-                         class="error-message" >
+                         class="error-message">
                         Gender is required.
                     </div>
         
@@ -104,7 +104,7 @@
                     </div>
         
                     <div class="terms-group">
-                        <label><input type="checkbox" [(ngModel)]="agreedToTerms" name="terms">I agree to the Terms and Conditions & Privacy Policy of TrustCare</label>
+                        <label><input type="checkbox" [(ngModel)]="agreedToTerms" name="terms" required>I agree to the Terms and Conditions & Privacy Policy of TrustCare</label>
                         <div *ngIf="bookingForm.controls['terms'].invalid && (bookingForm.controls['terms'].dirty || bookingForm.controls['terms'].touched)"
                              class="error-message" style="color: red;font-size: 0.9rem">
                             Please agree to the Terms and Conditions.

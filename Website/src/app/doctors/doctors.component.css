@@ -1,0 +1,39 @@
+.booked-checkups {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .doctor {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .doctor-info {
+    color: #333;
+  }
+  
+  .doctor-info h3 {
+    color: #2cd3e2;
+    margin-bottom: 5px;
+  }
+  
+  .actions {
+    text-align: right;
+    margin-top: 10px;
+  }
+  
+  .actions button {
+    background-color: #2cd3e2;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  
+  .actions button:hover {
+    background-color: #1ba8b9;
+  }
+  

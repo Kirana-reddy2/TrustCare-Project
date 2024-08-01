@@ -1,6 +1,5 @@
-import { Component, ViewChild } from '@angular/core';
-import { NgForm } from '@angular/forms';
-import { BookingService } from '../booking.service'; // Import your BookingService
+import { Component } from '@angular/core';
+import emailjs, { EmailJSResponseStatus } from 'emailjs-com';
 
 @Component({
   selector: 'app-booking',
@@ -18,58 +17,44 @@ export class BookingComponent {
     time: ''
   };
 
-  agreedToTerms = false;
-  todayDate: string;
-  minDate: string;
-  maxDate: string;
+  agreedToTerms: boolean = false; // Add this line to define agreedToTerms
 
-  @ViewChild('bookingForm') bookingForm!: NgForm;
+  minDate: string = new Date().toISOString().split('T')[0];
+  maxDate: string = new Date(new Date().setFullYear(new Date().getFullYear() + 1)).toISOString().split('T')[0];
 
-  constructor(private bookingService: BookingService) {
-    this.todayDate = this.formatDate(new Date());
-    this.minDate = this.todayDate;
-    this.maxDate = '9999-12-31';
+  public sendEmail(data: any): void {
+    const emailData = {
+      user_name: data.name,
+      user_email: data.email,
+      user_mobile: data.mobile,
+      user_department: data.department,
+      user_date: data.date,
+      user_time: data.time,
+      to_email: data.email, // Send to user's email
+      subject: 'Booking Confirmation'
+    };
+
+    emailjs.send('service_5y0zqsg', 'template_blqulid', emailData, '8Ym5D9eWUCL_Wz8sR')
+      .then((result: EmailJSResponseStatus) => {
+        console.log(result.text);
+        alert('Booking confirmation email sent successfully.');
+      }, (error) => {
+        console.log(error.text);
+        alert('Failed to send booking confirmation email. Please try again.');
+      });
   }
 
-  formatDate(date: Date): string {
-    const year = date.getFullYear();
-    let month = (1 + date.getMonth()).toString().padStart(2, '0');
-    let day = date.getDate().toString().padStart(2, '0');
-    return `${year}-${month}-${day}`;
-  }
+  public generateOTP(form: any): void {
+    if (form.invalid) {
+      return;
+    }
 
-  generateOTP() {
-    console.log('Generating OTP...');
+    // Implement your booking service logic here
+    // For example, you can use your booking service to send booking data to the backend
 
-    // Call your booking service to save data in MySQL
-    this.bookingService.createBooking(this.appointmentData).subscribe(
-      (response) => {
-        console.log('Booking created successfully:', response);
+    this.sendEmail(this.appointmentData); // Call the sendEmail method
 
-        // Reset the form after successful submission
-        this.appointmentData = {
-          name: '',
-          gender: '',
-          mobile: '',
-          email: '',
-          department: '',
-          date: '',
-          time: ''
-        };
-        this.agreedToTerms = false;
-
-        // Use ViewChild to reset the form
-        if (this.bookingForm) {
-          this.bookingForm.resetForm();
-        }
-
-        // Display success message
-        alert('Booking submitted successfully.');
-      },
-      (error) => {
-        console.error('Error creating booking:', error);
-        alert('Failed to submit booking. Please try again.');
-      }
-    );
+    // Show an alert for successful booking submission
+    alert('Booking submitted successfully.');
   }
 }

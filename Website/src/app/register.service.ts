@@ -9,7 +9,7 @@ import { Observable, Subject } from 'rxjs';
 export class RegisterService {
   isUserloggedIn :any; 
   loginStatus: Subject<any>;      
-  private baseUrl = 'http://localhost:8083'; // Adjust the base URL as needed
+  private baseUrl = 'http://localhost:8083'; 
  constructor(private http: HttpClient, private router: Router) {
    this.isUserloggedIn=true;
    this.loginStatus = new Subject();
@@ -47,7 +47,6 @@ export class RegisterService {
  register(data: any) {
    return this.http.post("http://localhost:8083/registeruser", data);
  }
-
  getAllCustomers() {
    return this.http.get("http://localhost:8083/getallnames");
  }
