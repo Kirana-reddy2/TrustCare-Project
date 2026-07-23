@@ -1,0 +1,1 @@
+TrustCare is a web-based Hospital Management System designed using Angular and Spring Boot to simplify hospital operations and improve the experience for both patients and healthcare providers. The application enables patients to manage appointments and access healthcare services through an intuitive and responsive interface.
