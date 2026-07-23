@@ -39,7 +39,8 @@ import { GeneralComponent} from './general/general.component';
 
 import { NgxCaptchaModule } from 'ngx-captcha';
 import { CaptchaComponent } from './captcha/captcha.component';
-import { EmailComponent } from './email/email.component'; // Import NgxCaptchaModule
+import { EmailComponent } from './email/email.component';
+import { SampleComponent } from './sample/sample.component'; // Import NgxCaptchaModule
 
 @NgModule({
   declarations: [
@@ -75,7 +76,8 @@ import { EmailComponent } from './email/email.component'; // Import NgxCaptchaMo
     NutritionistComponent,
     GeneralComponent,
     CaptchaComponent,
-    EmailComponent
+    EmailComponent,
+    SampleComponent
   ],
   imports: [
     BrowserModule,

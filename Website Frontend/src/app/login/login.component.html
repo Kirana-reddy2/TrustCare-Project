@@ -17,10 +17,10 @@
                 <div  *ngIf="Password.errors?.['pattern']&&Password.value?.length>=10 &&Password.touched" style="font-size: 0.7rem;color: red;">Password must contain at least one uppercase,lowercase letter, one digit, and one special character</div>
                 <a routerLink="/forgot">Forgot Password?</a><br><br>
                 <app-captcha (captchaValidated)="onCaptchaValidated($event)"></app-captcha>
-        
         <button type="submit" [disabled]="!loginForm.valid || !captchaVerified" class="btn btn-dark">Login</button>
                 <p>New User? <a routerLink="/register">Create Account?</a></p>
             </form>
+        
         </div>
     </div>
 </div>
